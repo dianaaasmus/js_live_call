@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>02 Externes Script</title>
+    <link rel="stylesheet" href="../style.css" />
+
+    <!--
+      Drei Varianten, ein externes Script einzubinden:
+
+      ohne Attribut -> blockiert das HTML-Parsing, bis die Datei geladen und ausgeführt ist
+      defer         -> lädt parallel, läuft NACH dem HTML, Reihenfolge bleibt erhalten
+      async         -> lädt parallel, läuft SOFORT nach dem Laden, Reihenfolge offen
+    -->
+    <script src="blocking.js"></script>
+    <script src="defer-a.js" defer></script>
+    <script src="defer-b.js" defer></script>
+    <script src="async.js" async></script>
+  </head>
+  <body>
+    <h1>2. Externes Script mit <code>src</code></h1>
+    <p>
+      Lade die Seite ein paar Mal neu und schau in der Konsole auf die
+      Reihenfolge.
+    </p>
+
+    <!-- Klassisch am Ende vom body: das DOM darüber existiert schon. -->
+    <script src="body-end.js"></script>
+  </body>
+</html>

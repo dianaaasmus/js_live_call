@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>01 Inline-Script</title>
+    <link rel="stylesheet" href="../style.css" />
+    <!-- https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script -->
+  </head>
+  <body>
+    <h1>1. Inline-Script</h1>
+    <p>Der JS-Code steht direkt im HTML. Kein Import, keine extra Datei.</p>
+    <pre id="out"></pre>
+    <script>
+      // https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script#attributes
+      console.log("Hallo");
+      document.getElementById("out").textContent =
+        "Hallo aus dem Inline-Script";
+
+      const greeting = "Ich bin global";
+    </script>
+  </body>
+</html>
